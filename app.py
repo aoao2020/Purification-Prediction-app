@@ -100,7 +100,7 @@ st.markdown(
 # Load predictor
 # =====================================================
 
-MODEL_CACHE_VERSION = "product-reaction-v2"
+MODEL_CACHE_VERSION = "product-reaction-v3"
 
 
 @st.cache_resource

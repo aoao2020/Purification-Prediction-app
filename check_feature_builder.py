@@ -89,8 +89,8 @@ MODEL_TEST_CONFIG = {
         "ratio_method": True,
     },
     "product_based_silica_end": {
-        "path": MODELS_DIR / "silica_solvent_final_ratio_LightGBM_rdkit_solvent_method_product_based_model.pkl",
-        "fea_type": "rdkit_solvent_method",
+        "path": MODELS_DIR / "silica_solvent_final_ratio_LightGBM_morgan_rdkit_solvent_method_product_based_model.pkl",
+        "fea_type": "morgan_rdkit_solvent_method",
         "target_compound": "product",
         "method": "Silica",
         "solvent": "EtOAc/Hexane",
@@ -136,8 +136,8 @@ MODEL_TEST_CONFIG = {
         "ratio_method": True,
     },
     "reaction_based_silica_end": {
-        "path": MODELS_DIR / "silica_solvent_final_ratio_LightGBM_rdkit_agent_solvent_method_reaction_based_model.pkl",
-        "fea_type": "rdkit_agent_solvent_method",
+        "path": MODELS_DIR / "silica_solvent_final_ratio_LightGBM_morgan_rdkit_agent_solvent_method_reaction_based_model.pkl",
+        "fea_type": "morgan_rdkit_agent_solvent_method",
         "target_compound": "reactant_product",
         "method": "Silica",
         "solvent": "EtOAc/Hexane",

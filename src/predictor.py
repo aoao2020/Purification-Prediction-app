@@ -118,7 +118,7 @@ class PurificationPredictor:
             "silica_end":
             joblib.load(
                 self.models_dir
-                / "silica_solvent_final_ratio_LightGBM_rdkit_solvent_method_product_based_model.pkl"
+                / "silica_solvent_final_ratio_LightGBM_morgan_rdkit_solvent_method_product_based_model.pkl"
             ),
 
         }
@@ -152,7 +152,7 @@ class PurificationPredictor:
             "silica_end":
             joblib.load(
                 self.models_dir
-                / "silica_solvent_final_ratio_LightGBM_rdkit_agent_solvent_method_reaction_based_model.pkl"
+                / "silica_solvent_final_ratio_LightGBM_morgan_rdkit_agent_solvent_method_reaction_based_model.pkl"
             ),
 
         }
@@ -233,7 +233,7 @@ class PurificationPredictor:
                 "morgan_solvent_method",
 
                 "silica_end":
-                "rdkit_solvent_method",
+                "morgan_rdkit_solvent_method",
 
             }
 
@@ -257,7 +257,7 @@ class PurificationPredictor:
                 "morgan_agent_solvent_method",
 
                 "silica_end":
-                "rdkit_agent_solvent_method",
+                "morgan_rdkit_agent_solvent_method",
 
             }
 
